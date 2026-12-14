@@ -1,14 +1,14 @@
 {
-    "BOT_TOKEN": "",
+    "BOT_TOKEN": "MTMwMjgyNjc5ODg1NzU4ODc2Nw.GVmqo9.piA5rPVwlc1aH8IBh1dSfqRZvI4dvhfcd-dUqE",
     "PRESENCE_NAME": "DayZ",
     "PRESENCE_TYPE": "WATCHING",
     "POLLING_INTERVAL": 300,
     "SERVERS": [
         {
-            "NAME": "Deadfall",
-            "CHANNEL_ID": "1302827689761312859",
-            "ADDRESS": "103.214.108.10",
-            "PORT": "2303"
-        }
+            "NAME": "Blackpool",
+            "CHANNEL_ID": "1527509943983276062",
+            "ADDRESS": "40.160.20.15",
+            "PORT": "27017"
+        }    
     ]
 }
